@@ -4,7 +4,7 @@
 SmartFarm-IDS is a **hybrid Intrusion Detection System (IDS)** designed for **smart agriculture and IoT-based farming environments**.  
 It combines **network-level attack detection (Layer 1)** and **behavioral anomaly detection on sensor data (Layer 2)** to provide comprehensive security.
 
-The system detects **external cyber attacks** such as port scanning and DoS attacks, as well as **internal anomalies** caused by faulty sensors or insider threats.
+The system detects`s **external cyber attacks** such as port scanning and DoS attacks, as well as **internal anomalies** caused by faulty sensors or insider threats.
 
 ## 🧠 System Architecture
 
